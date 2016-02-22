@@ -10,15 +10,15 @@
 
 Params:
 
-`m (Movie ID)`
+1. `m (Movie ID)`
 
 
 ***
 
 ### /3.0/api/film-times/
-Method: POST
+* Method: POST
 
 Params:
 
-`s (Cinema ID)`
-`m (Movie ID)`
+1. `s (Cinema ID)`
+1. `m (Movie ID)`
