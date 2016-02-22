@@ -1,5 +1,10 @@
 ## Host: https://api.odeon.co.uk
+* Method: POST
 
+Params:
+
+1. `s (Cinema ID)`
+2. `date (Date 2016-02-22)`
 
 ### /3.0/api/films-by-cinema/
 
@@ -21,4 +26,4 @@ Params:
 Params:
 
 1. `s (Cinema ID)`
-1. `m (Movie ID)`
+2. `m (Movie ID)`
